@@ -152,7 +152,7 @@
           "dates": { "start": "2025-10", "end": "2026-04", "display": "Oct 2025 – Apr 2026" },
           "commits": 18,
           "phases": 3,
-          "repo": "alrf",
+          "repo": "arlf",
           "primaryLanguage": "Python",
           "domain": "AI infrastructure / LLM orchestration / Developer framework",
           "description": "A lightweight Python framework that classifies incoming queries by complexity, routes them to the right LLM provider and model, optionally injects a RAG context hook, evaluates confidence, and retries via escalation — all without any LLM inside the framework itself. Supports OpenAI, Anthropic, Google Gemini, and local Ollama. Every routing decision is persisted to SQLite and surfaced in a Rich CLI dashboard.",
@@ -196,6 +196,65 @@
             { "year": 2026, "label": "Gemma4 upgrade + cloud backend (Feb-Apr)" }
           ],
           "version": null
+        },
+        {
+          "id": "devpulse",
+          "name": "DevPulse Buddy",
+          "tagline": "Windows Developer Context Overlay",
+          "featured": false,
+          "dates": { "start": "2022-02", "end": "2023-01", "display": "2022 – 2023" },
+          "commits": 40,
+          "phases": 5,
+          "repo": "DevPulse",
+          "primaryLanguage": "C#",
+          "domain": "Developer productivity / desktop utility",
+          "description": "A lightweight always-on-top Windows overlay that helps developers switch tasks quickly, track focused time by project, capture meeting notes and blockers, and auto-generate standup updates from structured entries. Built commit by commit from a bare WPF shell into a production-ready daily assistant with Slack integration and MSIX installer.",
+          "story": "A developer kept losing context when switching tasks and forgetting blockers at standup. They built a tiny WPF overlay for project and time switching, added fast note and blocker capture for meetings, built deterministic standup summaries from structured data, hardened it with migrations and crash logging, and shipped v1.0 in January 2023.",
+          "tags": ["C#", ".NET 6", "WPF", "SQLite", "Dapper", "FluentMigrator", "Serilog", "xUnit", "MSIX", "Slack Webhook"],
+          "highlights": [
+            { "label": "Platform", "value": "Windows WPF desktop + system tray" },
+            { "label": "Storage", "value": "Local SQLite — no cloud dependency" },
+            { "label": "v1.0.0", "value": "Standup generator + MSIX installer" }
+          ],
+          "milestones": [
+            { "year": 2022, "label": "Overlay + timer tracking foundation (Feb–Apr)" },
+            { "year": 2022, "label": "Notes, meeting mode, and blockers (May–Jul)" },
+            { "year": 2022, "label": "Standup and summary engine (Aug–Sep)" },
+            { "year": 2022, "label": "Production readiness, migrations, MSIX (Oct–Nov)" },
+            { "year": 2023, "label": "Slack integration, analytics, v1.0.0 (Dec–Jan)" }
+          ],
+          "version": "v1.0.0"
+        },
+        {
+          "id": "snippetvault",
+          "name": "SnippetVault",
+          "tagline": "Self-Hosted Team Code Snippet Manager with AI Copilot",
+          "featured": false,
+          "dates": { "start": "2022-01", "end": "2026-01", "display": "2022 – 2026" },
+          "commits": 58,
+          "phases": 8,
+          "repo": "SnippetVault",
+          "primaryLanguage": "JavaScript",
+          "domain": "Developer productivity / team tooling / full-stack web",
+          "description": "A self-hosted local-first web app for storing, tagging, searching, and securely sharing code snippets across a developer team — with a futuristic dark UI, command palette, client-side encryption for sensitive snippets, local Ollama AI assistant (explain, summarize, refactor, convert, RAG search), and project workspaces. Standard snippets use AES-256-GCM server-side encryption; sensitive snippets use client-side libsodium sealed box before upload. Grew to include hybrid BM25 + vector RAG search with citation anchors, a streaming Ollama copilot, AI Convert and AI Suggest actions, and a complete futuristic UI overhaul.",
+          "story": "A team kept losing snippets on Slack. One developer built a Node.js + React vault with Monaco Editor and VS Code theming. Tags, FTS5 search, and a Ctrl+K command palette arrived when finding snippets became painful. When env keys landed in the vault they added hybrid encryption — AES-GCM server-side for standard snippets, libsodium client-side for sensitive ones with time-bound expiry. v1.0 shipped December 2022. In 2025 they wired up RAG search and a local Ollama copilot for explain, summarize, and refactor-draft. v2.0 shipped. Then a full UI overhaul landed — Space Grotesk font, JetBrains Mono, orange accent on near-black, dot-grid background, glass-morphism cards, Lucide icons, and a fixed sidebar. AI Convert and AI Suggest followed, along with markdown rendering in all AI panels and clickable citation chips in RAG.",
+          "tags": ["JavaScript", "Node.js", "React 18", "Vite 5", "Express", "SQLite", "Monaco Editor", "libsodium", "LangChain", "Ollama", "BM25", "Vector Search", "Zod", "Helmet", "Space Grotesk", "JetBrains Mono", "Lucide"],
+          "highlights": [
+            { "label": "Encryption", "value": "Hybrid AES-GCM + libsodium sealed box" },
+            { "label": "AI", "value": "RAG search + explain/summarize/refactor/convert" },
+            { "label": "UI", "value": "Futuristic dark — orange accent, dot grid, glass cards" }
+          ],
+          "milestones": [
+            { "year": 2022, "label": "Core vault: Monaco Editor + VS Code theming + JWT auth" },
+            { "year": 2022, "label": "Tags, FTS5 search, projects, Ctrl+K command palette" },
+            { "year": 2022, "label": "Hybrid encryption + libsodium sensitive snippets with expiry" },
+            { "year": 2022, "label": "Zod validation, rate limiting, backup/restore — v1.0.0" },
+            { "year": 2025, "label": "RAG assistant: BM25 + vector hybrid with citation anchors" },
+            { "year": 2025, "label": "Local Ollama copilot (explain / summarize / refactor) — v2.0.0" },
+            { "year": 2025, "label": "Full UI overhaul: Space Grotesk, orange accent, glass design, Lucide" },
+            { "year": 2026, "label": "AI Convert + AI Suggest, markdown rendering, clickable RAG citations" }
+          ],
+          "version": "v2.0.0"
         }
       ]
     },
