@@ -16,7 +16,7 @@
           "primaryLanguage": "TypeScript",
           "domain": "Developer tooling / AI workflow orchestration / Full-stack web",
           "description": "Started as a plain Kanban board I built for my own dev workflow. Six years later it's a visual flow builder where LLM agents move tasks through Requirements → Plan → Code → Review → Test automatically. The git log tells the whole story: drag-and-drop in 2019, OpenAI streaming in 2022, real-time WebSocket orchestration in 2023, local Ollama models in 2024, and a React Flow canvas with custom node types in 2025.",
-          "story": "A developer built a task board for themselves in 2019 — basic Kanban, drag and drop, SQLite. By 2025 it was a platform — visual flow builder, drag-to-connect agents, custom prompts per node. v3.0.0 shipped June 2025.",
+          "story": "I built a task board for my own dev workflow in 2019 — basic Kanban, drag and drop, SQLite. By 2025 it was a platform — visual flow builder, drag-to-connect agents, custom prompts per node. v3.0.0 shipped June 2025.",
           "tags": ["TypeScript","React 19","Next.js 15","Socket.io","OpenAI","Anthropic","Google Gemini","Ollama","React Flow","shadcn/ui","Framer Motion","Zustand","SQLite","Docker","Recharts"],
           "highlights": [
             { "label": "Spans", "value": "6 phases, 6 years" },
@@ -44,7 +44,7 @@
           "primaryLanguage": "Python",
           "domain": "Machine learning engineering / MLOps / Production systems",
           "description": "A Python MLOps service that trains a scikit-learn classifier on tabular income data, serves predictions via FastAPI, logs every inference to Postgres, detects feature drift against a training baseline, and supports automated retraining. Built commit-by-commit from a lone notebook to a monitored production system — four years of real-world evolution captured in 30 commits.",
-          "story": "A data scientist got tired of running notebooks manually. They turned training code into scripts, slapped a FastAPI wrapper on the model, got burned by flat log files and migrated to Postgres, added drift detection when predictions started going sideways, wired up automated retraining and CI/CD, and shipped v2.0.0 four years after the first commit.",
+          "story": "I got tired of running notebooks manually. Turned the training code into scripts, slapped a FastAPI wrapper on the model, got burned by flat log files and migrated to Postgres, added drift detection when predictions started going sideways, wired up automated retraining and CI/CD, and shipped v2.0.0 four years after the first commit.",
           "tags": ["Python 3.12","FastAPI","scikit-learn","Postgres","Evidently","Prometheus","APScheduler","Alembic","structlog","Pydantic v2","Docker","GitHub Actions"],
           "highlights": [
             { "label": "Journey", "value": "Notebook → CI/CD in 4 years" },
@@ -71,7 +71,7 @@
           "primaryLanguage": "Python",
           "domain": "Developer tooling / Information retrieval / RAG / Full-stack web",
           "description": "A RAG system that ingests a developer team's documents, logs, tickets, and markdown notes into a hybrid vector + keyword index, then answers natural-language questions grounded in that real data. Streams answers token-by-token with clickable citations back to the exact chunk.",
-          "story": "A developer got fed up digging through logs, Jira, and wiki separately. They built a retrieval pipeline for documents first, wired up OpenAI for answers, built a Next.js chat UI. By late 2024 it ingested logs and tickets too. In early 2025 they added BM25 and a reranker because pure vector search kept missing exact error codes. By December 2025 it had an analytics dashboard, query history, and a proper v1.0.0 tag.",
+          "story": "I got fed up digging through logs, Jira, and the wiki separately. Built a retrieval pipeline for documents first, wired up OpenAI for answers, built a Next.js chat UI. By late 2024 it was ingesting logs and tickets too. In early 2025 I added BM25 and a reranker because pure vector search kept missing exact error codes. By December 2025 it had an analytics dashboard, query history, and a proper v1.0.0 tag.",
           "tags": ["Python 3.12","FastAPI","Next.js 14","ChromaDB","BM25","RRF Fusion","Cross-Encoder Reranking","OpenAI","sentence-transformers","Framer Motion","shadcn/ui","Recharts","Geist"],
           "highlights": [
             { "label": "Retrieval", "value": "Vector + BM25 + RRF + reranking" },
@@ -98,7 +98,7 @@
           "primaryLanguage": "Python",
           "domain": "Natural language processing / Text classification / ML engineering",
           "description": "A Python NLP project that classifies news articles by topic. Started with TF-IDF + logistic regression in 2019, moved to BERT fine-tuning in 2020, simplified with HuggingFace pipelines in 2022, added GPT-3.5 in 2023, survived the OpenAI SDK breaking change in 2024, and finally cut the cloud dependency entirely in 2026 by running Llama 3 locally. Seven years to go full circle back to zero API cost.",
-          "story": "A developer learned NLP the hard way — TF-IDF first in 2019, switched to BERT in 2020, simplified with HuggingFace pipelines in 2022, added GPT-3.5 in 2023 and liked the accuracy but hated the bill, survived the OpenAI SDK breaking change in 2024, and finally cut the cloud dependency entirely in 2026 by running Llama 3 locally — seven years to go full circle back to zero API cost.",
+          "story": "I learned NLP the hard way — TF-IDF first in 2019, switched to BERT in 2020, simplified with HuggingFace pipelines in 2022, added GPT-3.5 in 2023 and liked the accuracy but hated the bill, survived the OpenAI SDK breaking change in 2024, and finally cut the cloud dependency entirely in 2026 by running Llama 3 locally — seven years to go full circle back to zero API cost.",
           "tags": ["Python 3.12","scikit-learn","NLTK","BERT","HuggingFace Transformers","FastAPI","OpenAI","Ollama","Llama 3","Docker"],
           "highlights": [
             { "label": "AG News accuracy", "value": "93%+ (BERT fine-tuned)" },
@@ -127,7 +127,7 @@
           "primaryLanguage": "Python",
           "domain": "AgriTech / LangChain agents / Farmer decision support",
           "description": "A LangChain/LangGraph agent that pulls daily APMC mandi prices from the Government of India's Agmarknet API, reasons across price differentials, transport cost, and weather forecasts, and recommends optimal sell locations for farmers — delivering advice in Telugu. A WhatsApp bot lets farmers text their crop and quantity and receive a response in Telugu within 30 seconds.",
-          "story": "Built for farmers in Andhra Pradesh and Telangana who needed actionable price data — not vague advice, but exact rupee figures with transport costs factored in. Output in Telugu via the TeluguBridge MCP integration so the actual end user can read it.",
+          "story": "I built this for farmers in Andhra Pradesh and Telangana who needed actionable price data — not vague advice, but exact rupee figures with transport costs factored in. Output in Telugu via my TeluguBridge MCP so the actual end user can read it.",
           "tags": ["Python 3.11","LangChain","LangGraph","FastAPI","Next.js","Leaflet","Twilio WhatsApp","TeluguBridge MCP","Redis","SQLite","LangSmith","Open-Meteo API"],
           "highlights": [
             { "label": "Output language", "value": "Telugu with ₹ figures + distances" },
@@ -156,7 +156,7 @@
           "primaryLanguage": "Python",
           "domain": "AI infrastructure / LLM orchestration / Developer framework",
           "description": "A lightweight Python framework that classifies incoming queries by complexity, routes them to the right LLM provider and model, optionally injects a RAG context hook, evaluates confidence, and retries via escalation — all without any LLM inside the framework itself. Supports OpenAI, Anthropic, Google Gemini, and local Ollama. Every routing decision is persisted to SQLite and surfaced in a Rich CLI dashboard.",
-          "story": "Built because I was paying GPT-4o prices for 'what is Redis?' queries across three different apps. The classifier is pure Python heuristics — no LLM needed to decide which LLM to call. Cost savings show in real time on the Rich dashboard.",
+          "story": "I built this because I was paying GPT-4o prices for 'what is Redis?' queries across three different apps. The classifier is pure Python heuristics — no LLM needed to decide which LLM to call. Cost savings show in real time on the Rich dashboard.",
           "tags": ["Python 3.12","OpenAI","Anthropic","Google Gemini","Ollama","tiktoken","structlog","aiosqlite","Rich","click","Pydantic v2","respx"],
           "highlights": [
             { "label": "Policies", "value": "cost_aware / quality_first / latency_first" },
@@ -182,7 +182,7 @@
           "primaryLanguage": "Python",
           "domain": "NLP / Local AI tooling / Developer utilities",
           "description": "A local MCP server exposing four Telugu NLP tools — translate, transliterate, simplify, summarize — evolving from a Gemma3-backed prototype to a stack of specialized models. EN→TE uses IT3-llama, TE→EN uses NLLB-200-1.3B, Roman→Telugu uses IndicXlit. Integrates as a sidecar with MandiMind.",
-          "story": "Started as a weekend project — Gemma3 was already running locally, IT3-llama was too new to trust. Each specialized model was swapped in one tool at a time after benchmarking.",
+          "story": "Started as a weekend project — Gemma3 was already running locally and IT3-llama was too new to trust. I benchmarked and swapped in each specialized model one tool at a time.",
           "tags": ["Python","MCP stdio","IT3-llama","NLLB-200-1.3B","IndicXlit","Gemma4:e4b","Ollama","Gemini 2.0 Flash","Claude API","transformers"],
           "highlights": [
             { "label": "VRAM", "value": "Fits in 16 GB (RTX 5070 Ti)" },
@@ -209,7 +209,7 @@
           "primaryLanguage": "C#",
           "domain": "Developer productivity / desktop utility",
           "description": "A lightweight always-on-top Windows overlay that helps developers switch tasks quickly, track focused time by project, capture meeting notes and blockers, and auto-generate standup updates from structured entries. Built commit by commit from a bare WPF shell into a production-ready daily assistant with Slack integration and MSIX installer.",
-          "story": "A developer kept losing context when switching tasks and forgetting blockers at standup. They built a tiny WPF overlay for project and time switching, added fast note and blocker capture for meetings, built deterministic standup summaries from structured data, hardened it with migrations and crash logging, and shipped v1.0 in January 2023.",
+          "story": "I kept losing context when switching tasks and forgetting blockers at standup. Built a tiny WPF overlay for project and time switching, added fast note and blocker capture for meetings, built deterministic standup summaries from structured data, hardened it with migrations and crash logging, and shipped v1.0 in January 2023.",
           "tags": ["C#", ".NET 6", "WPF", "SQLite", "Dapper", "FluentMigrator", "Serilog", "xUnit", "MSIX", "Slack Webhook"],
           "highlights": [
             { "label": "Platform", "value": "Windows WPF desktop + system tray" },
@@ -237,7 +237,7 @@
           "primaryLanguage": "JavaScript",
           "domain": "Developer productivity / team tooling / full-stack web",
           "description": "A self-hosted local-first web app for storing, tagging, searching, and securely sharing code snippets across a developer team — with a futuristic dark UI, command palette, client-side encryption for sensitive snippets, local Ollama AI assistant (explain, summarize, refactor, convert, RAG search), and project workspaces. Standard snippets use AES-256-GCM server-side encryption; sensitive snippets use client-side libsodium sealed box before upload. Grew to include hybrid BM25 + vector RAG search with citation anchors, a streaming Ollama copilot, AI Convert and AI Suggest actions, and a complete futuristic UI overhaul.",
-          "story": "A team kept losing snippets on Slack. One developer built a Node.js + React vault with Monaco Editor and VS Code theming. Tags, FTS5 search, and a Ctrl+K command palette arrived when finding snippets became painful. When env keys landed in the vault they added hybrid encryption — AES-GCM server-side for standard snippets, libsodium client-side for sensitive ones with time-bound expiry. v1.0 shipped December 2022. In 2025 they wired up RAG search and a local Ollama copilot for explain, summarize, and refactor-draft. v2.0 shipped. Then a full UI overhaul landed — Space Grotesk font, JetBrains Mono, orange accent on near-black, dot-grid background, glass-morphism cards, Lucide icons, and a fixed sidebar. AI Convert and AI Suggest followed, along with markdown rendering in all AI panels and clickable citation chips in RAG.",
+          "story": "My team kept losing snippets on Slack, so I built a Node.js + React vault with Monaco Editor and VS Code theming. Tags, FTS5 search, and a Ctrl+K command palette came when finding snippets got painful. When env keys started landing in the vault I added hybrid encryption — AES-GCM server-side for standard snippets, libsodium client-side for sensitive ones with time-bound expiry. v1.0 shipped December 2022. In 2025 I wired up RAG search and a local Ollama copilot for explain, summarize, and refactor-draft. v2.0 shipped. Then came a full UI overhaul — Space Grotesk font, JetBrains Mono, orange accent on near-black, dot-grid background, glass-morphism cards, Lucide icons, and a fixed sidebar. AI Convert and AI Suggest followed, along with markdown rendering in all AI panels and clickable citation chips in RAG.",
           "tags": ["JavaScript", "Node.js", "React 18", "Vite 5", "Express", "SQLite", "Monaco Editor", "libsodium", "LangChain", "Ollama", "BM25", "Vector Search", "Zod", "Helmet", "Space Grotesk", "JetBrains Mono", "Lucide"],
           "highlights": [
             { "label": "Encryption", "value": "Hybrid AES-GCM + libsodium sealed box" },
