@@ -5,263 +5,15 @@
       "subtitle": "Things I've built over the years — production systems, AI tooling, and full-stack platforms. Most started as a personal itch and grew into something real.",
       "items": [
         {
-          "id": "flowboard",
-          "name": "FlowBoard",
-          "tagline": "Multi-Agent Developer Task Board",
-          "featured": true,
-          "dates": { "start": "2019-03", "end": "2025-06", "display": "2019 – 2025" },
-          "commits": 75,
-          "phases": 6,
-          "repo": "flowboard",
-          "primaryLanguage": "TypeScript",
-          "domain": "Developer tooling / AI workflow orchestration / Full-stack web",
-          "description": "Started as a plain Kanban board I built for my own dev workflow. Six years later it's a visual flow builder where LLM agents move tasks through Requirements → Plan → Code → Review → Test automatically. The git log tells the whole story: drag-and-drop in 2019, OpenAI streaming in 2022, real-time WebSocket orchestration in 2023, local Ollama models in 2024, and a React Flow canvas with custom node types in 2025.",
-          "story": "I built a task board for my own dev workflow in 2019 — basic Kanban, drag and drop, SQLite. By 2025 it was a platform — visual flow builder, drag-to-connect agents, custom prompts per node. v3.0.0 shipped June 2025.",
-          "tags": ["TypeScript","React 19","Next.js 15","Socket.io","OpenAI","Anthropic","Google Gemini","Ollama","React Flow","shadcn/ui","Framer Motion","Zustand","SQLite","Docker","Recharts"],
-          "highlights": [
-            { "label": "Spans", "value": "6 phases, 6 years" },
-            { "label": "Stack evolution", "value": "CRA → Next.js 15 → React Flow" },
-            { "label": "Providers", "value": "OpenAI, Anthropic, Google, Ollama" }
-          ],
-          "milestones": [
-            { "year": 2019, "label": "Kanban board with drag-and-drop" },
-            { "year": 2022, "label": "OpenAI streaming agents" },
-            { "year": 2023, "label": "Real-time WebSocket pipeline + Auth" },
-            { "year": 2024, "label": "Local Ollama + shadcn/ui + monitoring dashboard" },
-            { "year": 2025, "label": "React Flow visual builder, v3.0.0" }
-          ],
-          "version": "v3.0.0"
-        },
-        {
-          "id": "stratum",
-          "name": "Stratum",
-          "tagline": "Production ML Service — Training, Serving & Monitoring",
-          "featured": true,
-          "dates": { "start": "2021-06", "end": "2025-06", "display": "2021 – 2025" },
-          "commits": 30,
-          "phases": 5,
-          "repo": "stratum",
-          "primaryLanguage": "Python",
-          "domain": "Machine learning engineering / MLOps / Production systems",
-          "description": "A Python MLOps service that trains a scikit-learn classifier on tabular income data, serves predictions via FastAPI, logs every inference to Postgres, detects feature drift against a training baseline, and supports automated retraining. Built commit-by-commit from a lone notebook to a monitored production system — four years of real-world evolution captured in 30 commits.",
-          "story": "I got tired of running notebooks manually. Turned the training code into scripts, slapped a FastAPI wrapper on the model, got burned by flat log files and migrated to Postgres, added drift detection when predictions started going sideways, wired up automated retraining and CI/CD, and shipped v2.0.0 four years after the first commit.",
-          "tags": ["Python 3.12","FastAPI","scikit-learn","Postgres","Evidently","Prometheus","APScheduler","Alembic","structlog","Pydantic v2","Docker","GitHub Actions"],
-          "highlights": [
-            { "label": "Journey", "value": "Notebook → CI/CD in 4 years" },
-            { "label": "Monitoring", "value": "KS-test drift detection + email alerts" },
-            { "label": "v2.0.0", "value": "Auto-retraining + model registry" }
-          ],
-          "milestones": [
-            { "year": 2021, "label": "Notebook → scripts + FastAPI" },
-            { "year": 2022, "label": "Postgres prediction store + structured logging" },
-            { "year": 2023, "label": "Drift detection + monitoring" },
-            { "year": 2025, "label": "Retraining pipeline + CI/CD, v2.0.0" }
-          ],
-          "version": "v2.0.0"
-        },
-        {
-          "id": "dev-desk",
-          "name": "Dev Desk",
-          "tagline": "AI Developer Knowledge & Ops Copilot",
-          "featured": false,
-          "dates": { "start": "2024-04", "end": "2025-12", "display": "2024 – 2025" },
-          "commits": 36,
-          "phases": 6,
-          "repo": "dev-desk",
-          "primaryLanguage": "Python",
-          "domain": "Developer tooling / Information retrieval / RAG / Full-stack web",
-          "description": "A RAG system that ingests a developer team's documents, logs, tickets, and markdown notes into a hybrid vector + keyword index, then answers natural-language questions grounded in that real data. Streams answers token-by-token with clickable citations back to the exact chunk.",
-          "story": "I got fed up digging through logs, Jira, and the wiki separately. Built a retrieval pipeline for documents first, wired up OpenAI for answers, built a Next.js chat UI. By late 2024 it was ingesting logs and tickets too. In early 2025 I added BM25 and a reranker because pure vector search kept missing exact error codes. By December 2025 it had an analytics dashboard, query history, and a proper v1.0.0 tag.",
-          "tags": ["Python 3.12","FastAPI","Next.js 14","ChromaDB","BM25","RRF Fusion","Cross-Encoder Reranking","OpenAI","sentence-transformers","Framer Motion","shadcn/ui","Recharts","Geist"],
-          "highlights": [
-            { "label": "Retrieval", "value": "Vector + BM25 + RRF + reranking" },
-            { "label": "Sources", "value": "PDFs, logs, GitHub issues, Markdown" },
-            { "label": "v1.0.0", "value": "Streaming answers + analytics dashboard" }
-          ],
-          "milestones": [
-            { "year": 2024, "label": "ChromaDB + OpenAI answers + Next.js chat UI" },
-            { "year": 2024, "label": "Multi-source: logs, tickets, markdown" },
-            { "year": 2025, "label": "BM25 + RRF + cross-encoder reranking" },
-            { "year": 2025, "label": "Streaming SSE + async ingestion, v1.0.0" }
-          ],
-          "version": "v1.0.0"
-        },
-        {
-          "id": "textlens",
-          "name": "TextLens",
-          "tagline": "Text Classification from TF-IDF to LLMs — Seven-Year Journey",
-          "featured": false,
-          "dates": { "start": "2019-02", "end": "2026-03", "display": "2019 – 2026" },
-          "commits": 42,
-          "phases": 6,
-          "repo": "textlens",
-          "primaryLanguage": "Python",
-          "domain": "Natural language processing / Text classification / ML engineering",
-          "description": "A Python NLP project that classifies news articles by topic. Started with TF-IDF + logistic regression in 2019, moved to BERT fine-tuning in 2020, simplified with HuggingFace pipelines in 2022, added GPT-3.5 in 2023, survived the OpenAI SDK breaking change in 2024, and finally cut the cloud dependency entirely in 2026 by running Llama 3 locally. Seven years to go full circle back to zero API cost.",
-          "story": "I learned NLP the hard way — TF-IDF first in 2019, switched to BERT in 2020, simplified with HuggingFace pipelines in 2022, added GPT-3.5 in 2023 and liked the accuracy but hated the bill, survived the OpenAI SDK breaking change in 2024, and finally cut the cloud dependency entirely in 2026 by running Llama 3 locally — seven years to go full circle back to zero API cost.",
-          "tags": ["Python 3.12","scikit-learn","NLTK","BERT","HuggingFace Transformers","FastAPI","OpenAI","Ollama","Llama 3","Docker"],
-          "highlights": [
-            { "label": "AG News accuracy", "value": "93%+ (BERT fine-tuned)" },
-            { "label": "Cost in 2026", "value": "$0.00 with local Llama 3" },
-            { "label": "Backends", "value": "TF-IDF / HuggingFace / GPT-4o-mini / Llama 3" }
-          ],
-          "milestones": [
-            { "year": 2019, "label": "TF-IDF + logistic regression baseline" },
-            { "year": 2020, "label": "BERT fine-tuning with HuggingFace Trainer" },
-            { "year": 2022, "label": "HuggingFace pipeline() + FastAPI service" },
-            { "year": 2023, "label": "GPT-3.5 classifier + evaluation harness, v1.0.0" },
-            { "year": 2024, "label": "OpenAI SDK v1 migration + GPT-4o-mini" },
-            { "year": 2026, "label": "Ollama + Llama 3 local, v2.0.0" }
-          ],
-          "version": "v2.0.0"
-        },
-        {
-          "id": "mandimind",
-          "name": "MandiMind",
-          "tagline": "Mandi Price Arbitrage Agent for Farmers",
-          "featured": false,
-          "dates": { "start": "2025-07", "end": "2025-11", "display": "2025" },
-          "commits": 40,
-          "phases": 5,
-          "repo": "mandimind",
-          "primaryLanguage": "Python",
-          "domain": "AgriTech / LangChain agents / Farmer decision support",
-          "description": "A LangChain/LangGraph agent that pulls daily APMC mandi prices from the Government of India's Agmarknet API, reasons across price differentials, transport cost, and weather forecasts, and recommends optimal sell locations for farmers — delivering advice in Telugu. A WhatsApp bot lets farmers text their crop and quantity and receive a response in Telugu within 30 seconds.",
-          "story": "I built this for farmers in Andhra Pradesh and Telangana who needed actionable price data — not vague advice, but exact rupee figures with transport costs factored in. Output in Telugu via my TeluguBridge MCP so the actual end user can read it.",
-          "tags": ["Python 3.11","LangChain","LangGraph","FastAPI","Next.js","Leaflet","Twilio WhatsApp","TeluguBridge MCP","Redis","SQLite","LangSmith","Open-Meteo API"],
-          "highlights": [
-            { "label": "Output language", "value": "Telugu with ₹ figures + distances" },
-            { "label": "Data source", "value": "data.gov.in Agmarknet API" },
-            { "label": "Reach", "value": "WhatsApp bot for AP & TS farmers" }
-          ],
-          "milestones": [
-            { "year": 2025, "label": "Data ingestion + SQLite (Jul)" },
-            { "year": 2025, "label": "LangChain agent with 4 tools (Aug)" },
-            { "year": 2025, "label": "Telugu output via TeluguBridge MCP (Sep)" },
-            { "year": 2025, "label": "FPO dashboard + LangGraph StateGraph (Oct)" },
-            { "year": 2025, "label": "WhatsApp bot + production hardening, v1.0.0 (Nov)" }
-          ],
-          "version": "v1.0.0",
-          "sampleOutput": "మీ 3 టన్నుల టమాటాలను గుంటూరు మండికి తీసుకెళ్ళండి. అక్కడ మోడల్ ధర ₹14/కేజీ — కర్నూలు కంటే ₹6 ఎక్కువ. రవాణా ఖర్చు తీసినా మీకు అదనంగా ₹9,200 వస్తుంది."
-        },
-        {
-          "id": "alrf",
-          "name": "ALRF",
-          "tagline": "Adaptive LLM Routing Framework",
-          "featured": false,
-          "dates": { "start": "2025-10", "end": "2026-04", "display": "Oct 2025 – Apr 2026" },
-          "commits": 18,
-          "phases": 3,
-          "repo": "arlf",
-          "primaryLanguage": "Python",
-          "domain": "AI infrastructure / LLM orchestration / Developer framework",
-          "description": "A lightweight Python framework that classifies incoming queries by complexity, routes them to the right LLM provider and model, optionally injects a RAG context hook, evaluates confidence, and retries via escalation — all without any LLM inside the framework itself. Supports OpenAI, Anthropic, Google Gemini, and local Ollama. Every routing decision is persisted to SQLite and surfaced in a Rich CLI dashboard.",
-          "story": "I built this because I was paying GPT-4o prices for 'what is Redis?' queries across three different apps. The classifier is pure Python heuristics — no LLM needed to decide which LLM to call. Cost savings show in real time on the Rich dashboard.",
-          "tags": ["Python 3.12","OpenAI","Anthropic","Google Gemini","Ollama","tiktoken","structlog","aiosqlite","Rich","click","Pydantic v2","respx"],
-          "highlights": [
-            { "label": "Policies", "value": "cost_aware / quality_first / latency_first" },
-            { "label": "Classifier", "value": "Pure Python heuristics — zero LLM calls" },
-            { "label": "v0.1.0", "value": "Live routing dashboard + decision explainer" }
-          ],
-          "milestones": [
-            { "year": 2025, "label": "Core routing engine + adapters (Oct-Nov)" },
-            { "year": 2026, "label": "Policies, confidence, Ollama, Gemini, RAG (Dec-Feb)" },
-            { "year": 2026, "label": "SQLite observability + Rich CLI, v0.1.0 (Mar-Apr)" }
-          ],
-          "version": "v0.1.0"
-        },
-        {
-          "id": "telugubridge",
-          "name": "TeluguBridge",
-          "tagline": "Local MCP Server for Telugu NLP",
-          "featured": false,
-          "dates": { "start": "2025-05", "end": "2026-04", "display": "May 2025 – Apr 2026" },
-          "commits": 30,
-          "phases": 4,
-          "repo": "telugubridge",
-          "primaryLanguage": "Python",
-          "domain": "NLP / Local AI tooling / Developer utilities",
-          "description": "A local MCP server exposing four Telugu NLP tools — translate, transliterate, simplify, summarize — evolving from a Gemma3-backed prototype to a stack of specialized models. EN→TE uses IT3-llama, TE→EN uses NLLB-200-1.3B, Roman→Telugu uses IndicXlit. Integrates as a sidecar with MandiMind.",
-          "story": "Started as a weekend project — Gemma3 was already running locally and IT3-llama was too new to trust. I benchmarked and swapped in each specialized model one tool at a time.",
-          "tags": ["Python","MCP stdio","IT3-llama","NLLB-200-1.3B","IndicXlit","Gemma4:e4b","Ollama","Gemini 2.0 Flash","Claude API","transformers"],
-          "highlights": [
-            { "label": "VRAM", "value": "Fits in 16 GB (RTX 5070 Ti)" },
-            { "label": "Latency", "value": "~1–2s per sentence on GPU" },
-            { "label": "Used by", "value": "MandiMind WhatsApp bot" }
-          ],
-          "milestones": [
-            { "year": 2025, "label": "Gemma3 prototype, all 4 tools (May-Jun)" },
-            { "year": 2025, "label": "Prompt hardening + retries + tests (Jul-Sep)" },
-            { "year": 2025, "label": "Specialized models one by one (Oct-Jan)" },
-            { "year": 2026, "label": "Gemma4 upgrade + cloud backend (Feb-Apr)" }
-          ],
-          "version": null
-        },
-        {
-          "id": "devpulse",
-          "name": "DevPulse Buddy",
-          "tagline": "Windows Developer Context Overlay",
-          "featured": false,
-          "dates": { "start": "2022-02", "end": "2023-01", "display": "2022 – 2023" },
-          "commits": 40,
-          "phases": 5,
-          "repo": "DevPulse",
-          "primaryLanguage": "C#",
-          "domain": "Developer productivity / desktop utility",
-          "description": "A lightweight always-on-top Windows overlay that helps developers switch tasks quickly, track focused time by project, capture meeting notes and blockers, and auto-generate standup updates from structured entries. Built commit by commit from a bare WPF shell into a production-ready daily assistant with Slack integration and MSIX installer.",
-          "story": "I kept losing context when switching tasks and forgetting blockers at standup. Built a tiny WPF overlay for project and time switching, added fast note and blocker capture for meetings, built deterministic standup summaries from structured data, hardened it with migrations and crash logging, and shipped v1.0 in January 2023.",
-          "tags": ["C#", ".NET 6", "WPF", "SQLite", "Dapper", "FluentMigrator", "Serilog", "xUnit", "MSIX", "Slack Webhook"],
-          "highlights": [
-            { "label": "Platform", "value": "Windows WPF desktop + system tray" },
-            { "label": "Storage", "value": "Local SQLite — no cloud dependency" },
-            { "label": "v1.0.0", "value": "Standup generator + MSIX installer" }
-          ],
-          "milestones": [
-            { "year": 2022, "label": "Overlay + timer tracking foundation (Feb–Apr)" },
-            { "year": 2022, "label": "Notes, meeting mode, and blockers (May–Jul)" },
-            { "year": 2022, "label": "Standup and summary engine (Aug–Sep)" },
-            { "year": 2022, "label": "Production readiness, migrations, MSIX (Oct–Nov)" },
-            { "year": 2023, "label": "Slack integration, analytics, v1.0.0 (Dec–Jan)" }
-          ],
-          "version": "v1.0.0"
-        },
-        {
-          "id": "snippetvault",
-          "name": "SnippetVault",
-          "tagline": "Self-Hosted Team Code Snippet Manager with AI Copilot",
-          "featured": false,
-          "dates": { "start": "2022-01", "end": "2026-01", "display": "2022 – 2026" },
-          "commits": 58,
-          "phases": 8,
-          "repo": "SnippetVault",
-          "primaryLanguage": "JavaScript",
-          "domain": "Developer productivity / team tooling / full-stack web",
-          "description": "A self-hosted local-first web app for storing, tagging, searching, and securely sharing code snippets across a developer team — with a futuristic dark UI, command palette, client-side encryption for sensitive snippets, local Ollama AI assistant (explain, summarize, refactor, convert, RAG search), and project workspaces. Standard snippets use AES-256-GCM server-side encryption; sensitive snippets use client-side libsodium sealed box before upload. Grew to include hybrid BM25 + vector RAG search with citation anchors, a streaming Ollama copilot, AI Convert and AI Suggest actions, and a complete futuristic UI overhaul.",
-          "story": "My team kept losing snippets on Slack, so I built a Node.js + React vault with Monaco Editor and VS Code theming. Tags, FTS5 search, and a Ctrl+K command palette came when finding snippets got painful. When env keys started landing in the vault I added hybrid encryption — AES-GCM server-side for standard snippets, libsodium client-side for sensitive ones with time-bound expiry. v1.0 shipped December 2022. In 2025 I wired up RAG search and a local Ollama copilot for explain, summarize, and refactor-draft. v2.0 shipped. Then came a full UI overhaul — Space Grotesk font, JetBrains Mono, orange accent on near-black, dot-grid background, glass-morphism cards, Lucide icons, and a fixed sidebar. AI Convert and AI Suggest followed, along with markdown rendering in all AI panels and clickable citation chips in RAG.",
-          "tags": ["JavaScript", "Node.js", "React 18", "Vite 5", "Express", "SQLite", "Monaco Editor", "libsodium", "LangChain", "Ollama", "BM25", "Vector Search", "Zod", "Helmet", "Space Grotesk", "JetBrains Mono", "Lucide"],
-          "highlights": [
-            { "label": "Encryption", "value": "Hybrid AES-GCM + libsodium sealed box" },
-            { "label": "AI", "value": "RAG search + explain/summarize/refactor/convert" },
-            { "label": "UI", "value": "Futuristic dark — orange accent, dot grid, glass cards" }
-          ],
-          "milestones": [
-            { "year": 2022, "label": "Core vault: Monaco Editor + VS Code theming + JWT auth" },
-            { "year": 2022, "label": "Tags, FTS5 search, projects, Ctrl+K command palette" },
-            { "year": 2022, "label": "Hybrid encryption + libsodium sensitive snippets with expiry" },
-            { "year": 2022, "label": "Zod validation, rate limiting, backup/restore — v1.0.0" },
-            { "year": 2025, "label": "RAG assistant: BM25 + vector hybrid with citation anchors" },
-            { "year": 2025, "label": "Local Ollama copilot (explain / summarize / refactor) — v2.0.0" },
-            { "year": 2025, "label": "Full UI overhaul: Space Grotesk, orange accent, glass design, Lucide" },
-            { "year": 2026, "label": "AI Convert + AI Suggest, markdown rendering, clickable RAG citations" }
-          ],
-          "version": "v2.0.0"
-        },
-        {
           "id": "cve-severity-net",
           "name": "CVE-Severity-Net",
           "tagline": "CVSS Severity Prediction that Beats Frontier LLMs at $0",
           "featured": true,
-          "dates": { "start": "2026-02", "end": "2026-06", "display": "2026" },
+          "dates": {
+            "start": "2026-02",
+            "end": "2026-06",
+            "display": "2026"
+          },
           "commits": 24,
           "phases": 4,
           "repo": "CVE-Severity-Net",
@@ -269,26 +21,63 @@
           "domain": "Security ML / NLP / Model fine-tuning",
           "description": "A fine-tuned google/flan-t5-base (250M params) that predicts CVSS v3.1 base vectors directly from CVE descriptions. On a 40,179-CVE held-out 2025 test set it beats Claude Opus 4.8 and GPT-5.4 zero-shot on exact match, band accuracy, and MAE — at zero inference cost. Ships with a reproducible data pipeline over the NVD API 2.0, per-metric evaluation across all 8 CVSS components, a model card, and a live Gradio demo on HuggingFace.",
           "story": "I was tired of paying $2 per thousand CVEs to have an LLM guess a CVSS vector — and of pasting vulnerability descriptions into someone else's API to do it. So I fine-tuned a 250M FLAN-T5 on a time-split of the NVD feed. The local model hit 44.9% exact-vector match, beating Claude Opus 4.8 and GPT-5.4 zero-shot at zero cost.",
-          "tags": ["Python 3.12","FLAN-T5","HuggingFace Transformers","PyTorch","Accelerate","Datasets","scikit-learn","Gradio","HuggingFace Hub","NVD API 2.0"],
+          "tags": [
+            "Python 3.12",
+            "FLAN-T5",
+            "HuggingFace Transformers",
+            "PyTorch",
+            "Accelerate",
+            "Datasets",
+            "scikit-learn",
+            "Gradio",
+            "HuggingFace Hub",
+            "NVD API 2.0"
+          ],
           "highlights": [
-            { "label": "Exact match", "value": "44.9% — beats Opus 4.8 (34.5%) & GPT-5.4 (26.5%)" },
-            { "label": "Cost", "value": "$0 / 1k CVEs vs $2.07 for Opus 4.8" },
-            { "label": "Eval", "value": "40,179-CVE held-out test, per-metric CVSS accuracy" }
+            {
+              "label": "Exact match",
+              "value": "44.9% — beats Opus 4.8 (34.5%) & GPT-5.4 (26.5%)"
+            },
+            {
+              "label": "Cost",
+              "value": "$0 / 1k CVEs vs $2.07 for Opus 4.8"
+            },
+            {
+              "label": "Eval",
+              "value": "40,179-CVE held-out test, per-metric CVSS accuracy"
+            }
           ],
           "milestones": [
-            { "year": 2026, "label": "Project scaffold + majority-class baseline (Feb–Mar)" },
-            { "year": 2026, "label": "NVD API 2.0 data pipeline + stratified split (Mar–Apr)" },
-            { "year": 2026, "label": "Full FLAN-T5 fine-tune, best checkpoint by exact match (Apr)" },
-            { "year": 2026, "label": "Per-metric eval, Gradio demo, model card — v4.0.0 (May–Jun)" }
+            {
+              "year": 2026,
+              "label": "Project scaffold + majority-class baseline (Feb–Mar)"
+            },
+            {
+              "year": 2026,
+              "label": "NVD API 2.0 data pipeline + stratified split (Mar–Apr)"
+            },
+            {
+              "year": 2026,
+              "label": "Full FLAN-T5 fine-tune, best checkpoint by exact match (Apr)"
+            },
+            {
+              "year": 2026,
+              "label": "Per-metric eval, Gradio demo, model card — v4.0.0 (May–Jun)"
+            }
           ],
-          "version": "v4.0.0"
+          "version": "v4.0.0",
+          "score": 93
         },
         {
           "id": "ctip",
           "name": "CTIP",
           "tagline": "Grounded, Auditable AI Threat Intelligence Platform",
           "featured": true,
-          "dates": { "start": "2015-03", "end": "2025-05", "display": "2015 – 2025" },
+          "dates": {
+            "start": "2015-03",
+            "end": "2025-05",
+            "display": "2015 – 2025"
+          },
           "commits": 51,
           "phases": 6,
           "repo": "ctip",
@@ -296,57 +85,150 @@
           "domain": "Cybersecurity / Threat intelligence / Grounded LLM systems / Information extraction",
           "description": "A fully grounded, auditable threat-intelligence pipeline that turns raw security reports into traceable findings — every output linked back to its source text. Ingestion and dedup feed a layered extractor (regex IOCs, spaCy NER, a fine-tuned cybersecurity NER model, and a MITRE ATT&CK technique mapper), followed by normalization, semantic dedup, validation, LLM summarization, and NLI-based hallucination detection. Low-confidence findings route to a human review queue; every transformation lands in an append-only audit log.",
           "story": "In 2015 this was just regexes pulling IOCs out of threat reports I was sick of reading by hand. It grew spaCy NER and MITRE ATT&CK mapping over the years — but the turning point was watching an LLM summarizer confidently assert things the source never said. Grounding became the hard rule: no finding ships without a citation to its exact source sentence, and an NLI check kills anything the source doesn't support.",
-          "tags": ["Python 3.11","FastAPI","spaCy","HuggingFace Transformers","PyTorch","sentence-transformers","ChromaDB","OpenAI","Anthropic","MITRE ATT&CK","RAGAS","Pydantic","tiktoken","Docker"],
+          "tags": [
+            "Python 3.11",
+            "FastAPI",
+            "spaCy",
+            "HuggingFace Transformers",
+            "PyTorch",
+            "sentence-transformers",
+            "ChromaDB",
+            "OpenAI",
+            "Anthropic",
+            "MITRE ATT&CK",
+            "RAGAS",
+            "Pydantic",
+            "tiktoken",
+            "Docker"
+          ],
           "highlights": [
-            { "label": "Span", "value": "10 years, 2015 → 2025, script to platform" },
-            { "label": "Grounding", "value": "94% — every finding cites source evidence" },
-            { "label": "Guardrails", "value": "NLI hallucination check + append-only audit log" }
+            {
+              "label": "Span",
+              "value": "10 years, 2015 → 2025, script to platform"
+            },
+            {
+              "label": "Grounding",
+              "value": "94% — every finding cites source evidence"
+            },
+            {
+              "label": "Guardrails",
+              "value": "NLI hallucination check + append-only audit log"
+            }
           ],
           "milestones": [
-            { "year": 2015, "label": "Rule-based IOC extraction + confidence scoring" },
-            { "year": 2017, "label": "Refactor into ctip package, pytest + regression runner" },
-            { "year": 2019, "label": "Pydantic schemas, fine-tuned NER, MITRE ATT&CK mapping" },
-            { "year": 2020, "label": "Flask → FastAPI, semantic dedup via sentence-transformers" },
-            { "year": 2022, "label": "LLM summarization + human review queue for low-confidence" },
-            { "year": 2024, "label": "ChromaDB, grounded citation agent, NLI hallucination guard" },
-            { "year": 2025, "label": "Immutable audit log, RAGAS eval, explainability chain" }
+            {
+              "year": 2015,
+              "label": "Rule-based IOC extraction + confidence scoring"
+            },
+            {
+              "year": 2017,
+              "label": "Refactor into ctip package, pytest + regression runner"
+            },
+            {
+              "year": 2019,
+              "label": "Pydantic schemas, fine-tuned NER, MITRE ATT&CK mapping"
+            },
+            {
+              "year": 2020,
+              "label": "Flask → FastAPI, semantic dedup via sentence-transformers"
+            },
+            {
+              "year": 2022,
+              "label": "LLM summarization + human review queue for low-confidence"
+            },
+            {
+              "year": 2024,
+              "label": "ChromaDB, grounded citation agent, NLI hallucination guard"
+            },
+            {
+              "year": 2025,
+              "label": "Immutable audit log, RAGAS eval, explainability chain"
+            }
           ],
-          "version": null
+          "version": null,
+          "score": 91
         },
         {
-          "id": "rice-disease-net",
-          "name": "RiceDiseaseNet",
-          "tagline": "15-Class Paddy Disease Classifier — DINOv2 Fine-Tune",
+          "id": "mandimind",
+          "name": "MandiMind",
+          "tagline": "Mandi Price Arbitrage Agent for Farmers",
           "featured": false,
-          "dates": { "start": "2025-10", "end": "2026-04", "display": "2025 – 2026" },
-          "commits": 23,
+          "dates": {
+            "start": "2025-07",
+            "end": "2025-11",
+            "display": "2025"
+          },
+          "commits": 40,
           "phases": 5,
-          "repo": "RiceDiseaseNet",
+          "repo": "mandimind",
           "primaryLanguage": "Python",
-          "domain": "Computer vision / AgriTech / Image classification",
-          "description": "A DINOv2-large vision transformer fine-tuned to classify 15 paddy disease and stress conditions from field photographs. Trained on 9,376 SHA256- and pHash-deduplicated images from three public Tamil Nadu and Bangladesh sources, using a two-phase linear-probe-then-full-finetune recipe on dual GPUs. Reaches 92.96% test accuracy and 0.9288 weighted F1, with a frozen test manifest and out-of-domain evaluation.",
-          "story": "Building MandiMind for farmers made me wonder what you could diagnose from just a phone photo of a paddy field. The hard part was the data, not the model: three overlapping public datasets, so before any training I built SHA256 + perceptual-hash dedup to stop duplicates leaking across the split. A two-phase DINOv2-large fine-tune, later expanded to 15 disease and stress classes, hit 93%.",
-          "tags": ["Python 3.11","PyTorch","DINOv2","timm","HuggingFace Transformers","torchvision","Accelerate","safetensors","imagehash","scikit-learn"],
+          "domain": "AgriTech / LangChain agents / Farmer decision support",
+          "description": "A LangChain/LangGraph agent that pulls daily APMC mandi prices from the Government of India's Agmarknet API, reasons across price differentials, transport cost, and weather forecasts, and recommends optimal sell locations for farmers — delivering advice in Telugu. A WhatsApp bot lets farmers text their crop and quantity and receive a response in Telugu within 30 seconds.",
+          "story": "I built this for farmers in Andhra Pradesh and Telangana who needed actionable price data — not vague advice, but exact rupee figures with transport costs factored in. Output in Telugu via my TeluguBridge MCP so the actual end user can read it.",
+          "tags": [
+            "Python 3.11",
+            "LangChain",
+            "LangGraph",
+            "FastAPI",
+            "Next.js",
+            "Leaflet",
+            "Twilio WhatsApp",
+            "TeluguBridge MCP",
+            "Redis",
+            "SQLite",
+            "LangSmith",
+            "Open-Meteo API"
+          ],
           "highlights": [
-            { "label": "Accuracy", "value": "92.96% test · 0.9288 weighted F1" },
-            { "label": "Classes", "value": "15 paddy disease + stress conditions" },
-            { "label": "Data", "value": "9,376 images, SHA256 + pHash deduped, 3 sources" }
+            {
+              "label": "Output language",
+              "value": "Telugu with ₹ figures + distances"
+            },
+            {
+              "label": "Data source",
+              "value": "data.gov.in Agmarknet API"
+            },
+            {
+              "label": "Reach",
+              "value": "WhatsApp bot for AP & TS farmers"
+            }
           ],
           "milestones": [
-            { "year": 2025, "label": "Scaffold + stratified split with frozen test manifest (Oct–Nov)" },
-            { "year": 2025, "label": "Augmentation config + transform validation (Dec)" },
-            { "year": 2026, "label": "DINOv2-large module + classification head (Jan)" },
-            { "year": 2026, "label": "Dual-GPU full fine-tune, best checkpoint by accuracy (Feb)" },
-            { "year": 2026, "label": "Confusion matrix, OOD eval, 15-class retrain — v5.0.0 (Mar–Apr)" }
+            {
+              "year": 2025,
+              "label": "Data ingestion + SQLite (Jul)"
+            },
+            {
+              "year": 2025,
+              "label": "LangChain agent with 4 tools (Aug)"
+            },
+            {
+              "year": 2025,
+              "label": "Telugu output via TeluguBridge MCP (Sep)"
+            },
+            {
+              "year": 2025,
+              "label": "FPO dashboard + LangGraph StateGraph (Oct)"
+            },
+            {
+              "year": 2025,
+              "label": "WhatsApp bot + production hardening, v1.0.0 (Nov)"
+            }
           ],
-          "version": "v5.0.0"
+          "version": "v1.0.0",
+          "sampleOutput": "మీ 3 టన్నుల టమాటాలను గుంటూరు మండికి తీసుకెళ్ళండి. అక్కడ మోడల్ ధర ₹14/కేజీ — కర్నూలు కంటే ₹6 ఎక్కువ. రవాణా ఖర్చు తీసినా మీకు అదనంగా ₹9,200 వస్తుంది.",
+          "score": 90
         },
         {
           "id": "tenglish-to-telugu",
           "name": "Telugu Transliterator",
           "tagline": "Romanized Telugu (Tenglish) → Telugu Script",
           "featured": false,
-          "dates": { "start": "2025-01", "end": "2026-05", "display": "2025 – 2026" },
+          "dates": {
+            "start": "2025-01",
+            "end": "2026-05",
+            "display": "2025 – 2026"
+          },
           "commits": 33,
           "phases": 4,
           "repo": "TenglishToTelugu",
@@ -354,20 +236,684 @@
           "domain": "NLP / Transliteration / Model training",
           "description": "A ByT5-based sequence model that converts Romanized Telugu (Tenglish) into native Telugu script. Built from a full data pipeline — Aksharantar and Dakshina ingestion, Unicode normalization and script filtering, direct + synthetic pair building, and rule-based quality scoring with a low-confidence review bucket — then trained and evaluated on CER/WER with per-slice metrics. Published with a model card, dataset card, and a Gradio space, and exposed as an MCP tool that feeds TeluguBridge.",
           "story": "I type Telugu in Roman letters like everyone I know — 'ela unnavu' instead of the script — and nothing reliably turned that back into real Telugu, so I built it. The defining call was going character-level with ByT5: Tenglish has no fixed spelling and people drop English words mid-sentence, which broke word-level models. A confusion-set pass to patch its systematic errors made it usable, and it now feeds TeluguBridge so MandiMind can answer farmers in readable script.",
-          "tags": ["Python 3.11","ByT5","HuggingFace Transformers","PyTorch","SentencePiece","indic-transliteration","jiwer","sacreBLEU","rapidfuzz","Gradio","MCP"],
+          "tags": [
+            "Python 3.11",
+            "ByT5",
+            "HuggingFace Transformers",
+            "PyTorch",
+            "SentencePiece",
+            "indic-transliteration",
+            "jiwer",
+            "sacreBLEU",
+            "rapidfuzz",
+            "Gradio",
+            "MCP"
+          ],
           "highlights": [
-            { "label": "Data", "value": "2.4M+ pairs from Aksharantar + Dakshina" },
-            { "label": "Eval", "value": "CER / WER with per-slice error buckets" },
-            { "label": "Integration", "value": "MCP tool feeding TeluguBridge" }
+            {
+              "label": "Data",
+              "value": "2.4M+ pairs from Aksharantar + Dakshina"
+            },
+            {
+              "label": "Eval",
+              "value": "CER / WER with per-slice error buckets"
+            },
+            {
+              "label": "Integration",
+              "value": "MCP tool feeding TeluguBridge"
+            }
           ],
           "milestones": [
-            { "year": 2025, "label": "Pipeline scaffold, schema validation, Unicode normalization (Jan–Mar)" },
-            { "year": 2025, "label": "Aksharantar adapter + direct/synthetic pair builder (Feb–Apr)" },
-            { "year": 2025, "label": "ByT5 baseline training + CER/WER eval harness (May–Jul)" },
-            { "year": 2025, "label": "Confusion-set analysis + curated v2 retrain (Aug–Oct)" },
-            { "year": 2026, "label": "Gradio space, model card, rename to telugu-transliterator (May)" }
+            {
+              "year": 2025,
+              "label": "Pipeline scaffold, schema validation, Unicode normalization (Jan–Mar)"
+            },
+            {
+              "year": 2025,
+              "label": "Aksharantar adapter + direct/synthetic pair builder (Feb–Apr)"
+            },
+            {
+              "year": 2025,
+              "label": "ByT5 baseline training + CER/WER eval harness (May–Jul)"
+            },
+            {
+              "year": 2025,
+              "label": "Confusion-set analysis + curated v2 retrain (Aug–Oct)"
+            },
+            {
+              "year": 2026,
+              "label": "Gradio space, model card, rename to telugu-transliterator (May)"
+            }
           ],
-          "version": "v1.1"
+          "version": "v1.1",
+          "score": 85
+        },
+        {
+          "id": "flowboard",
+          "name": "FlowBoard",
+          "tagline": "Multi-Agent Developer Task Board",
+          "featured": true,
+          "dates": {
+            "start": "2019-03",
+            "end": "2025-06",
+            "display": "2019 – 2025"
+          },
+          "commits": 75,
+          "phases": 6,
+          "repo": "flowboard",
+          "primaryLanguage": "TypeScript",
+          "domain": "Developer tooling / AI workflow orchestration / Full-stack web",
+          "description": "Started as a plain Kanban board I built for my own dev workflow. Six years later it's a visual flow builder where LLM agents move tasks through Requirements → Plan → Code → Review → Test automatically. The git log tells the whole story: drag-and-drop in 2019, OpenAI streaming in 2022, real-time WebSocket orchestration in 2023, local Ollama models in 2024, and a React Flow canvas with custom node types in 2025.",
+          "story": "I built a task board for my own dev workflow in 2019 — basic Kanban, drag and drop, SQLite. By 2025 it was a platform — visual flow builder, drag-to-connect agents, custom prompts per node. v3.0.0 shipped June 2025.",
+          "tags": [
+            "TypeScript",
+            "React 19",
+            "Next.js 15",
+            "Socket.io",
+            "OpenAI",
+            "Anthropic",
+            "Google Gemini",
+            "Ollama",
+            "React Flow",
+            "shadcn/ui",
+            "Framer Motion",
+            "Zustand",
+            "SQLite",
+            "Docker",
+            "Recharts"
+          ],
+          "highlights": [
+            {
+              "label": "Spans",
+              "value": "6 phases, 6 years"
+            },
+            {
+              "label": "Stack evolution",
+              "value": "CRA → Next.js 15 → React Flow"
+            },
+            {
+              "label": "Providers",
+              "value": "OpenAI, Anthropic, Google, Ollama"
+            }
+          ],
+          "milestones": [
+            {
+              "year": 2019,
+              "label": "Kanban board with drag-and-drop"
+            },
+            {
+              "year": 2022,
+              "label": "OpenAI streaming agents"
+            },
+            {
+              "year": 2023,
+              "label": "Real-time WebSocket pipeline + Auth"
+            },
+            {
+              "year": 2024,
+              "label": "Local Ollama + shadcn/ui + monitoring dashboard"
+            },
+            {
+              "year": 2025,
+              "label": "React Flow visual builder, v3.0.0"
+            }
+          ],
+          "version": "v3.0.0",
+          "score": 84
+        },
+        {
+          "id": "telugubridge",
+          "name": "TeluguBridge",
+          "tagline": "Local MCP Server for Telugu NLP",
+          "featured": false,
+          "dates": {
+            "start": "2025-05",
+            "end": "2026-04",
+            "display": "May 2025 – Apr 2026"
+          },
+          "commits": 30,
+          "phases": 4,
+          "repo": "telugubridge",
+          "primaryLanguage": "Python",
+          "domain": "NLP / Local AI tooling / Developer utilities",
+          "description": "A local MCP server exposing four Telugu NLP tools — translate, transliterate, simplify, summarize — evolving from a Gemma3-backed prototype to a stack of specialized models. EN→TE uses IT3-llama, TE→EN uses NLLB-200-1.3B, Roman→Telugu uses IndicXlit. Integrates as a sidecar with MandiMind.",
+          "story": "Started as a weekend project — Gemma3 was already running locally and IT3-llama was too new to trust. I benchmarked and swapped in each specialized model one tool at a time.",
+          "tags": [
+            "Python",
+            "MCP stdio",
+            "IT3-llama",
+            "NLLB-200-1.3B",
+            "IndicXlit",
+            "Gemma4:e4b",
+            "Ollama",
+            "Gemini 2.0 Flash",
+            "Claude API",
+            "transformers"
+          ],
+          "highlights": [
+            {
+              "label": "VRAM",
+              "value": "Fits in 16 GB (RTX 5070 Ti)"
+            },
+            {
+              "label": "Latency",
+              "value": "~1–2s per sentence on GPU"
+            },
+            {
+              "label": "Used by",
+              "value": "MandiMind WhatsApp bot"
+            }
+          ],
+          "milestones": [
+            {
+              "year": 2025,
+              "label": "Gemma3 prototype, all 4 tools (May-Jun)"
+            },
+            {
+              "year": 2025,
+              "label": "Prompt hardening + retries + tests (Jul-Sep)"
+            },
+            {
+              "year": 2025,
+              "label": "Specialized models one by one (Oct-Jan)"
+            },
+            {
+              "year": 2026,
+              "label": "Gemma4 upgrade + cloud backend (Feb-Apr)"
+            }
+          ],
+          "version": null,
+          "score": 83
+        },
+        {
+          "id": "snippetvault",
+          "name": "SnippetVault",
+          "tagline": "Self-Hosted Team Code Snippet Manager with AI Copilot",
+          "featured": false,
+          "dates": {
+            "start": "2022-01",
+            "end": "2026-01",
+            "display": "2022 – 2026"
+          },
+          "commits": 58,
+          "phases": 8,
+          "repo": "SnippetVault",
+          "primaryLanguage": "JavaScript",
+          "domain": "Developer productivity / team tooling / full-stack web",
+          "description": "A self-hosted local-first web app for storing, tagging, searching, and securely sharing code snippets across a developer team — with a futuristic dark UI, command palette, client-side encryption for sensitive snippets, local Ollama AI assistant (explain, summarize, refactor, convert, RAG search), and project workspaces. Standard snippets use AES-256-GCM server-side encryption; sensitive snippets use client-side libsodium sealed box before upload. Grew to include hybrid BM25 + vector RAG search with citation anchors, a streaming Ollama copilot, AI Convert and AI Suggest actions, and a complete futuristic UI overhaul.",
+          "story": "My team kept losing snippets on Slack, so I built a Node.js + React vault with Monaco Editor and VS Code theming. Tags, FTS5 search, and a Ctrl+K command palette came when finding snippets got painful. When env keys started landing in the vault I added hybrid encryption — AES-GCM server-side for standard snippets, libsodium client-side for sensitive ones with time-bound expiry. v1.0 shipped December 2022. In 2025 I wired up RAG search and a local Ollama copilot for explain, summarize, and refactor-draft. v2.0 shipped. Then came a full UI overhaul — Space Grotesk font, JetBrains Mono, orange accent on near-black, dot-grid background, glass-morphism cards, Lucide icons, and a fixed sidebar. AI Convert and AI Suggest followed, along with markdown rendering in all AI panels and clickable citation chips in RAG.",
+          "tags": [
+            "JavaScript",
+            "Node.js",
+            "React 18",
+            "Vite 5",
+            "Express",
+            "SQLite",
+            "Monaco Editor",
+            "libsodium",
+            "LangChain",
+            "Ollama",
+            "BM25",
+            "Vector Search",
+            "Zod",
+            "Helmet",
+            "Space Grotesk",
+            "JetBrains Mono",
+            "Lucide"
+          ],
+          "highlights": [
+            {
+              "label": "Encryption",
+              "value": "Hybrid AES-GCM + libsodium sealed box"
+            },
+            {
+              "label": "AI",
+              "value": "RAG search + explain/summarize/refactor/convert"
+            },
+            {
+              "label": "UI",
+              "value": "Futuristic dark — orange accent, dot grid, glass cards"
+            }
+          ],
+          "milestones": [
+            {
+              "year": 2022,
+              "label": "Core vault: Monaco Editor + VS Code theming + JWT auth"
+            },
+            {
+              "year": 2022,
+              "label": "Tags, FTS5 search, projects, Ctrl+K command palette"
+            },
+            {
+              "year": 2022,
+              "label": "Hybrid encryption + libsodium sensitive snippets with expiry"
+            },
+            {
+              "year": 2022,
+              "label": "Zod validation, rate limiting, backup/restore — v1.0.0"
+            },
+            {
+              "year": 2025,
+              "label": "RAG assistant: BM25 + vector hybrid with citation anchors"
+            },
+            {
+              "year": 2025,
+              "label": "Local Ollama copilot (explain / summarize / refactor) — v2.0.0"
+            },
+            {
+              "year": 2025,
+              "label": "Full UI overhaul: Space Grotesk, orange accent, glass design, Lucide"
+            },
+            {
+              "year": 2026,
+              "label": "AI Convert + AI Suggest, markdown rendering, clickable RAG citations"
+            }
+          ],
+          "version": "v2.0.0",
+          "score": 82
+        },
+        {
+          "id": "rice-disease-net",
+          "name": "RiceDiseaseNet",
+          "tagline": "15-Class Paddy Disease Classifier — DINOv2 Fine-Tune",
+          "featured": false,
+          "dates": {
+            "start": "2025-10",
+            "end": "2026-04",
+            "display": "2025 – 2026"
+          },
+          "commits": 23,
+          "phases": 5,
+          "repo": "RiceDiseaseNet",
+          "primaryLanguage": "Python",
+          "domain": "Computer vision / AgriTech / Image classification",
+          "description": "A DINOv2-large vision transformer fine-tuned to classify 15 paddy disease and stress conditions from field photographs. Trained on 9,376 SHA256- and pHash-deduplicated images from three public Tamil Nadu and Bangladesh sources, using a two-phase linear-probe-then-full-finetune recipe on dual GPUs. Reaches 92.96% test accuracy and 0.9288 weighted F1, with a frozen test manifest and out-of-domain evaluation.",
+          "story": "Building MandiMind for farmers made me wonder what you could diagnose from just a phone photo of a paddy field. The hard part was the data, not the model: three overlapping public datasets, so before any training I built SHA256 + perceptual-hash dedup to stop duplicates leaking across the split. A two-phase DINOv2-large fine-tune, later expanded to 15 disease and stress classes, hit 93%.",
+          "tags": [
+            "Python 3.11",
+            "PyTorch",
+            "DINOv2",
+            "timm",
+            "HuggingFace Transformers",
+            "torchvision",
+            "Accelerate",
+            "safetensors",
+            "imagehash",
+            "scikit-learn"
+          ],
+          "highlights": [
+            {
+              "label": "Accuracy",
+              "value": "92.96% test · 0.9288 weighted F1"
+            },
+            {
+              "label": "Classes",
+              "value": "15 paddy disease + stress conditions"
+            },
+            {
+              "label": "Data",
+              "value": "9,376 images, SHA256 + pHash deduped, 3 sources"
+            }
+          ],
+          "milestones": [
+            {
+              "year": 2025,
+              "label": "Scaffold + stratified split with frozen test manifest (Oct–Nov)"
+            },
+            {
+              "year": 2025,
+              "label": "Augmentation config + transform validation (Dec)"
+            },
+            {
+              "year": 2026,
+              "label": "DINOv2-large module + classification head (Jan)"
+            },
+            {
+              "year": 2026,
+              "label": "Dual-GPU full fine-tune, best checkpoint by accuracy (Feb)"
+            },
+            {
+              "year": 2026,
+              "label": "Confusion matrix, OOD eval, 15-class retrain — v5.0.0 (Mar–Apr)"
+            }
+          ],
+          "version": "v5.0.0",
+          "score": 81
+        },
+        {
+          "id": "stratum",
+          "name": "Stratum",
+          "tagline": "Production ML Service — Training, Serving & Monitoring",
+          "featured": true,
+          "dates": {
+            "start": "2021-06",
+            "end": "2025-06",
+            "display": "2021 – 2025"
+          },
+          "commits": 30,
+          "phases": 5,
+          "repo": "stratum",
+          "primaryLanguage": "Python",
+          "domain": "Machine learning engineering / MLOps / Production systems",
+          "description": "A Python MLOps service that trains a scikit-learn classifier on tabular income data, serves predictions via FastAPI, logs every inference to Postgres, detects feature drift against a training baseline, and supports automated retraining. Built commit-by-commit from a lone notebook to a monitored production system — four years of real-world evolution captured in 30 commits.",
+          "story": "I got tired of running notebooks manually. Turned the training code into scripts, slapped a FastAPI wrapper on the model, got burned by flat log files and migrated to Postgres, added drift detection when predictions started going sideways, wired up automated retraining and CI/CD, and shipped v2.0.0 four years after the first commit.",
+          "tags": [
+            "Python 3.12",
+            "FastAPI",
+            "scikit-learn",
+            "Postgres",
+            "Evidently",
+            "Prometheus",
+            "APScheduler",
+            "Alembic",
+            "structlog",
+            "Pydantic v2",
+            "Docker",
+            "GitHub Actions"
+          ],
+          "highlights": [
+            {
+              "label": "Journey",
+              "value": "Notebook → CI/CD in 4 years"
+            },
+            {
+              "label": "Monitoring",
+              "value": "KS-test drift detection + email alerts"
+            },
+            {
+              "label": "v2.0.0",
+              "value": "Auto-retraining + model registry"
+            }
+          ],
+          "milestones": [
+            {
+              "year": 2021,
+              "label": "Notebook → scripts + FastAPI"
+            },
+            {
+              "year": 2022,
+              "label": "Postgres prediction store + structured logging"
+            },
+            {
+              "year": 2023,
+              "label": "Drift detection + monitoring"
+            },
+            {
+              "year": 2025,
+              "label": "Retraining pipeline + CI/CD, v2.0.0"
+            }
+          ],
+          "version": "v2.0.0",
+          "score": 80
+        },
+        {
+          "id": "dev-desk",
+          "name": "Dev Desk",
+          "tagline": "AI Developer Knowledge & Ops Copilot",
+          "featured": false,
+          "dates": {
+            "start": "2024-04",
+            "end": "2025-12",
+            "display": "2024 – 2025"
+          },
+          "commits": 36,
+          "phases": 6,
+          "repo": "dev-desk",
+          "primaryLanguage": "Python",
+          "domain": "Developer tooling / Information retrieval / RAG / Full-stack web",
+          "description": "A RAG system that ingests a developer team's documents, logs, tickets, and markdown notes into a hybrid vector + keyword index, then answers natural-language questions grounded in that real data. Streams answers token-by-token with clickable citations back to the exact chunk.",
+          "story": "I got fed up digging through logs, Jira, and the wiki separately. Built a retrieval pipeline for documents first, wired up OpenAI for answers, built a Next.js chat UI. By late 2024 it was ingesting logs and tickets too. In early 2025 I added BM25 and a reranker because pure vector search kept missing exact error codes. By December 2025 it had an analytics dashboard, query history, and a proper v1.0.0 tag.",
+          "tags": [
+            "Python 3.12",
+            "FastAPI",
+            "Next.js 14",
+            "ChromaDB",
+            "BM25",
+            "RRF Fusion",
+            "Cross-Encoder Reranking",
+            "OpenAI",
+            "sentence-transformers",
+            "Framer Motion",
+            "shadcn/ui",
+            "Recharts",
+            "Geist"
+          ],
+          "highlights": [
+            {
+              "label": "Retrieval",
+              "value": "Vector + BM25 + RRF + reranking"
+            },
+            {
+              "label": "Sources",
+              "value": "PDFs, logs, GitHub issues, Markdown"
+            },
+            {
+              "label": "v1.0.0",
+              "value": "Streaming answers + analytics dashboard"
+            }
+          ],
+          "milestones": [
+            {
+              "year": 2024,
+              "label": "ChromaDB + OpenAI answers + Next.js chat UI"
+            },
+            {
+              "year": 2024,
+              "label": "Multi-source: logs, tickets, markdown"
+            },
+            {
+              "year": 2025,
+              "label": "BM25 + RRF + cross-encoder reranking"
+            },
+            {
+              "year": 2025,
+              "label": "Streaming SSE + async ingestion, v1.0.0"
+            }
+          ],
+          "version": "v1.0.0",
+          "score": 78
+        },
+        {
+          "id": "textlens",
+          "name": "TextLens",
+          "tagline": "Text Classification from TF-IDF to LLMs — Seven-Year Journey",
+          "featured": false,
+          "dates": {
+            "start": "2019-02",
+            "end": "2026-03",
+            "display": "2019 – 2026"
+          },
+          "commits": 42,
+          "phases": 6,
+          "repo": "textlens",
+          "primaryLanguage": "Python",
+          "domain": "Natural language processing / Text classification / ML engineering",
+          "description": "A Python NLP project that classifies news articles by topic. Started with TF-IDF + logistic regression in 2019, moved to BERT fine-tuning in 2020, simplified with HuggingFace pipelines in 2022, added GPT-3.5 in 2023, survived the OpenAI SDK breaking change in 2024, and finally cut the cloud dependency entirely in 2026 by running Llama 3 locally. Seven years to go full circle back to zero API cost.",
+          "story": "I learned NLP the hard way — TF-IDF first in 2019, switched to BERT in 2020, simplified with HuggingFace pipelines in 2022, added GPT-3.5 in 2023 and liked the accuracy but hated the bill, survived the OpenAI SDK breaking change in 2024, and finally cut the cloud dependency entirely in 2026 by running Llama 3 locally — seven years to go full circle back to zero API cost.",
+          "tags": [
+            "Python 3.12",
+            "scikit-learn",
+            "NLTK",
+            "BERT",
+            "HuggingFace Transformers",
+            "FastAPI",
+            "OpenAI",
+            "Ollama",
+            "Llama 3",
+            "Docker"
+          ],
+          "highlights": [
+            {
+              "label": "AG News accuracy",
+              "value": "93%+ (BERT fine-tuned)"
+            },
+            {
+              "label": "Cost in 2026",
+              "value": "$0.00 with local Llama 3"
+            },
+            {
+              "label": "Backends",
+              "value": "TF-IDF / HuggingFace / GPT-4o-mini / Llama 3"
+            }
+          ],
+          "milestones": [
+            {
+              "year": 2019,
+              "label": "TF-IDF + logistic regression baseline"
+            },
+            {
+              "year": 2020,
+              "label": "BERT fine-tuning with HuggingFace Trainer"
+            },
+            {
+              "year": 2022,
+              "label": "HuggingFace pipeline() + FastAPI service"
+            },
+            {
+              "year": 2023,
+              "label": "GPT-3.5 classifier + evaluation harness, v1.0.0"
+            },
+            {
+              "year": 2024,
+              "label": "OpenAI SDK v1 migration + GPT-4o-mini"
+            },
+            {
+              "year": 2026,
+              "label": "Ollama + Llama 3 local, v2.0.0"
+            }
+          ],
+          "version": "v2.0.0",
+          "score": 75
+        },
+        {
+          "id": "alrf",
+          "name": "ALRF",
+          "tagline": "Adaptive LLM Routing Framework",
+          "featured": false,
+          "dates": {
+            "start": "2025-10",
+            "end": "2026-04",
+            "display": "Oct 2025 – Apr 2026"
+          },
+          "commits": 18,
+          "phases": 3,
+          "repo": "arlf",
+          "primaryLanguage": "Python",
+          "domain": "AI infrastructure / LLM orchestration / Developer framework",
+          "description": "A lightweight Python framework that classifies incoming queries by complexity, routes them to the right LLM provider and model, optionally injects a RAG context hook, evaluates confidence, and retries via escalation — all without any LLM inside the framework itself. Supports OpenAI, Anthropic, Google Gemini, and local Ollama. Every routing decision is persisted to SQLite and surfaced in a Rich CLI dashboard.",
+          "story": "I built this because I was paying GPT-4o prices for 'what is Redis?' queries across three different apps. The classifier is pure Python heuristics — no LLM needed to decide which LLM to call. Cost savings show in real time on the Rich dashboard.",
+          "tags": [
+            "Python 3.12",
+            "OpenAI",
+            "Anthropic",
+            "Google Gemini",
+            "Ollama",
+            "tiktoken",
+            "structlog",
+            "aiosqlite",
+            "Rich",
+            "click",
+            "Pydantic v2",
+            "respx"
+          ],
+          "highlights": [
+            {
+              "label": "Policies",
+              "value": "cost_aware / quality_first / latency_first"
+            },
+            {
+              "label": "Classifier",
+              "value": "Pure Python heuristics — zero LLM calls"
+            },
+            {
+              "label": "v0.1.0",
+              "value": "Live routing dashboard + decision explainer"
+            }
+          ],
+          "milestones": [
+            {
+              "year": 2025,
+              "label": "Core routing engine + adapters (Oct-Nov)"
+            },
+            {
+              "year": 2026,
+              "label": "Policies, confidence, Ollama, Gemini, RAG (Dec-Feb)"
+            },
+            {
+              "year": 2026,
+              "label": "SQLite observability + Rich CLI, v0.1.0 (Mar-Apr)"
+            }
+          ],
+          "version": "v0.1.0",
+          "score": 72
+        },
+        {
+          "id": "devpulse",
+          "name": "DevPulse Buddy",
+          "tagline": "Windows Developer Context Overlay",
+          "featured": false,
+          "dates": {
+            "start": "2022-02",
+            "end": "2023-01",
+            "display": "2022 – 2023"
+          },
+          "commits": 40,
+          "phases": 5,
+          "repo": "DevPulse",
+          "primaryLanguage": "C#",
+          "domain": "Developer productivity / desktop utility",
+          "description": "A lightweight always-on-top Windows overlay that helps developers switch tasks quickly, track focused time by project, capture meeting notes and blockers, and auto-generate standup updates from structured entries. Built commit by commit from a bare WPF shell into a production-ready daily assistant with Slack integration and MSIX installer.",
+          "story": "I kept losing context when switching tasks and forgetting blockers at standup. Built a tiny WPF overlay for project and time switching, added fast note and blocker capture for meetings, built deterministic standup summaries from structured data, hardened it with migrations and crash logging, and shipped v1.0 in January 2023.",
+          "tags": [
+            "C#",
+            ".NET 6",
+            "WPF",
+            "SQLite",
+            "Dapper",
+            "FluentMigrator",
+            "Serilog",
+            "xUnit",
+            "MSIX",
+            "Slack Webhook"
+          ],
+          "highlights": [
+            {
+              "label": "Platform",
+              "value": "Windows WPF desktop + system tray"
+            },
+            {
+              "label": "Storage",
+              "value": "Local SQLite — no cloud dependency"
+            },
+            {
+              "label": "v1.0.0",
+              "value": "Standup generator + MSIX installer"
+            }
+          ],
+          "milestones": [
+            {
+              "year": 2022,
+              "label": "Overlay + timer tracking foundation (Feb–Apr)"
+            },
+            {
+              "year": 2022,
+              "label": "Notes, meeting mode, and blockers (May–Jul)"
+            },
+            {
+              "year": 2022,
+              "label": "Standup and summary engine (Aug–Sep)"
+            },
+            {
+              "year": 2022,
+              "label": "Production readiness, migrations, MSIX (Oct–Nov)"
+            },
+            {
+              "year": 2023,
+              "label": "Slack integration, analytics, v1.0.0 (Dec–Jan)"
+            }
+          ],
+          "version": "v1.0.0",
+          "score": 67
         }
       ]
     },
@@ -376,15 +922,60 @@
       "subtitle": "Small tools I built because I wanted them to exist. All Rust. All terminal-native. All still in daily use.",
       "items": [
         {
+          "id": "mcphost",
+          "name": "MCPHost",
+          "binary": "mcphost",
+          "dates": {
+            "display": "Feb 2025 – May 2026"
+          },
+          "commits": 19,
+          "primaryLanguage": "Rust",
+          "description": "A Rust MCP server that exposes local developer tools to Claude Desktop — file operations, shell execution, git history, and code search. Rust binary starts instantly, uses minimal memory, and gives full control over allowed paths and commands.",
+          "motivation": "Node.js MCP servers have large footprint. Rust binary starts instantly. Also wanted path and command allowlists.",
+          "tags": [
+            "Rust",
+            "Tokio",
+            "JSON-RPC 2.0",
+            "MCP stdio",
+            "serde_json",
+            "libgit2",
+            "ignore crate",
+            "notify",
+            "tracing"
+          ],
+          "features": [
+            "9 tools: read_file, write_file, list_directory, run_command, search_files, ask_ollama, git_log, git_diff, git_status",
+            "allowed_paths config — file tools restricted",
+            "allowed_commands config — shell allowlist",
+            "ask_ollama — delegate sub-queries to local model",
+            "File change notifications via MCP subscriptions"
+          ],
+          "version": "v1.0.0",
+          "score": 74
+        },
+        {
           "id": "chatcli",
           "name": "ChatCLI",
           "binary": "chat",
-          "dates": { "display": "Oct 2024 – May 2026" },
+          "dates": {
+            "display": "Oct 2024 – May 2026"
+          },
           "commits": 22,
           "primaryLanguage": "Rust",
           "description": "A Rust CLI for chatting with LLMs from the terminal. Starts with Ollama for single-turn queries, grows to support TOML prompt templates, SQLite conversation history, named sessions, OpenAI and Anthropic providers, streaming output, and a full ratatui TUI chat interface.",
           "motivation": "Switching to a browser just to ask an AI a question breaks flow.",
-          "tags": ["Rust","Ollama","OpenAI","Anthropic","ratatui","crossterm","rusqlite","clap 4","tokio","SSE streaming"],
+          "tags": [
+            "Rust",
+            "Ollama",
+            "OpenAI",
+            "Anthropic",
+            "ratatui",
+            "crossterm",
+            "rusqlite",
+            "clap 4",
+            "tokio",
+            "SSE streaming"
+          ],
           "features": [
             "Pipe mode: echo 'explain this' | chat ask --pipe",
             "TOML prompt templates with {{input}} substitution",
@@ -393,37 +984,30 @@
             "Streaming output for all three providers",
             "ratatui TUI with provider/model selector"
           ],
-          "version": "v1.0.0"
-        },
-        {
-          "id": "mcphost",
-          "name": "MCPHost",
-          "binary": "mcphost",
-          "dates": { "display": "Feb 2025 – May 2026" },
-          "commits": 19,
-          "primaryLanguage": "Rust",
-          "description": "A Rust MCP server that exposes local developer tools to Claude Desktop — file operations, shell execution, git history, and code search. Rust binary starts instantly, uses minimal memory, and gives full control over allowed paths and commands.",
-          "motivation": "Node.js MCP servers have large footprint. Rust binary starts instantly. Also wanted path and command allowlists.",
-          "tags": ["Rust","Tokio","JSON-RPC 2.0","MCP stdio","serde_json","libgit2","ignore crate","notify","tracing"],
-          "features": [
-            "9 tools: read_file, write_file, list_directory, run_command, search_files, ask_ollama, git_log, git_diff, git_status",
-            "allowed_paths config — file tools restricted",
-            "allowed_commands config — shell allowlist",
-            "ask_ollama — delegate sub-queries to local model",
-            "File change notifications via MCP subscriptions"
-          ],
-          "version": "v1.0.0"
+          "version": "v1.0.0",
+          "score": 72
         },
         {
           "id": "timelog",
           "name": "TimeLog",
           "binary": "tl",
-          "dates": { "display": "Mar 2023 – Feb 2025" },
+          "dates": {
+            "display": "Mar 2023 – Feb 2025"
+          },
           "commits": 29,
           "primaryLanguage": "Rust",
           "description": "A local developer time tracker. tl start, do work, tl stop. Projects and tags for grouping. A ratatui TUI dashboard with a live ticking elapsed counter, project bar chart, and daily timeline view.",
           "motivation": "Was losing track of where coding time went. Built the simplest possible tracker.",
-          "tags": ["Rust","rusqlite","ratatui","crossterm","clap 4","chrono","csv","ureq"],
+          "tags": [
+            "Rust",
+            "rusqlite",
+            "ratatui",
+            "crossterm",
+            "clap 4",
+            "chrono",
+            "csv",
+            "ureq"
+          ],
           "features": [
             "tl start / tl stop / tl status",
             "Projects and tags for grouping",
@@ -434,18 +1018,29 @@
             "CSV export",
             "Optional Ollama AI weekly summary"
           ],
-          "version": "v2.0.0"
+          "version": "v2.0.0",
+          "score": 68
         },
         {
           "id": "quicknote",
           "name": "QuickNote",
           "binary": "qn",
-          "dates": { "display": "Dec 2022 – Dec 2023" },
+          "dates": {
+            "display": "Dec 2022 – Dec 2023"
+          },
           "commits": 16,
           "primaryLanguage": "Rust",
           "description": "A fast, terminal-native Markdown notes manager. File-based storage — notes are plain .md files, metadata in a TOML index. No database. qn create 'my idea' opens in $EDITOR and tracks everything automatically.",
           "motivation": "Wanted something that felt as fast as the terminal itself.",
-          "tags": ["Rust","clap 4","TOML","Markdown","chrono","serde","walkdir"],
+          "tags": [
+            "Rust",
+            "clap 4",
+            "TOML",
+            "Markdown",
+            "chrono",
+            "serde",
+            "walkdir"
+          ],
           "features": [
             "Create, list, read, edit, delete, archive, export",
             "Tag system: qn list --tag rust",
@@ -454,7 +1049,8 @@
             "Export all to single timestamped Markdown",
             "Self-contained ~/.quicknote/ directory"
           ],
-          "version": "v1.0.0"
+          "version": "v1.0.0",
+          "score": 64
         }
       ]
     }
