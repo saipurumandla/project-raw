@@ -295,21 +295,23 @@
           "featured": true,
           "dates": {
             "start": "2019-03",
-            "end": "2025-06",
-            "display": "2019 – 2025"
+            "end": "2026-09",
+            "display": "2019 – 2026"
           },
-          "commits": 75,
-          "phases": 6,
+          "commits": 106,
+          "phases": 8,
           "repo": "flowboard",
           "primaryLanguage": "TypeScript",
           "domain": "Developer tooling / AI workflow orchestration / Full-stack web",
-          "description": "Started as a plain Kanban board I built for my own dev workflow. Six years later it's a visual flow builder where LLM agents move tasks through Requirements → Plan → Code → Review → Test automatically. The git log tells the whole story: drag-and-drop in 2019, OpenAI streaming in 2022, real-time WebSocket orchestration in 2023, local Ollama models in 2024, and a React Flow canvas with custom node types in 2025.",
-          "story": "I built a task board for my own dev workflow in 2019 — basic Kanban, drag and drop, SQLite. By 2025 it was a platform — visual flow builder, drag-to-connect agents, custom prompts per node. v3.0.0 shipped June 2025.",
+          "description": "Started as a plain Kanban board I built for my own dev workflow. Seven years later it's a visual flow builder where LLM agents move tasks through Requirements → Plan → Code → Review → Test, calling real tools over MCP with a human approval gate in front of anything that touches a filesystem. The git log tells the whole story: drag-and-drop in 2019, OpenAI streaming in 2022, real-time WebSocket orchestration in 2023, local Ollama models in 2024, a React Flow canvas in 2025, and in 2026 MCP tool access, durable resumable runs, and a golden-run eval harness.",
+          "story": "I built a task board for my own dev workflow in 2019 — basic Kanban, drag and drop, SQLite. By 2025 it was a platform: visual flow builder, drag-to-connect agents, custom prompts per node. Then I actually used it for two weeks and spent all of June fixing what that exposed — state not surviving a restart because two modules opened different SQLite files, prompts breaking in the production build, a review→fix loop the agents needed to stop ping-ponging. It went quiet for seven months after that. I came back in 2026 with one complaint: the agents could only do what I'd hardcoded for them. MCP fixed that, an approval gate had to land in the same phase because agents could now run commands, and runs became durable so a crash resumes instead of re-billing every agent above it. The last commits are a golden-run eval — changing a prompt stopped being a matter of vibes.",
           "tags": [
             "TypeScript",
             "React 19",
             "Next.js 15",
             "Socket.io",
+            "MCP",
+            "@modelcontextprotocol/sdk",
             "OpenAI",
             "Anthropic",
             "Google Gemini",
@@ -318,6 +320,7 @@
             "shadcn/ui",
             "Framer Motion",
             "Zustand",
+            "Zod",
             "SQLite",
             "Docker",
             "Recharts"
@@ -325,15 +328,15 @@
           "highlights": [
             {
               "label": "Spans",
-              "value": "6 phases, 6 years"
+              "value": "8 phases, 7 years, 106 commits"
             },
             {
-              "label": "Stack evolution",
-              "value": "CRA → Next.js 15 → React Flow"
+              "label": "Agent tools",
+              "value": "MCP client + per-node approval gate"
             },
             {
-              "label": "Providers",
-              "value": "OpenAI, Anthropic, Google, Ollama"
+              "label": "Reliability",
+              "value": "Durable runs — resume from last completed node"
             }
           ],
           "milestones": [
@@ -355,10 +358,18 @@
             },
             {
               "year": 2025,
-              "label": "React Flow visual builder, v3.0.0"
+              "label": "React Flow visual builder, v3.0.0 (Jan–Jun)"
+            },
+            {
+              "year": 2025,
+              "label": "Pipeline hardening: done column, pause/resume, review→fix loop (Jun)"
+            },
+            {
+              "year": 2026,
+              "label": "MCP tools + approval gate, durable runs, golden-run evals — v5.0.0"
             }
           ],
-          "version": "v3.0.0",
+          "version": "v5.0.0",
           "score": 84
         },
         {
@@ -792,25 +803,27 @@
           "featured": false,
           "dates": {
             "start": "2025-10",
-            "end": "2026-04",
-            "display": "Oct 2025 – Apr 2026"
+            "end": "2026-09",
+            "display": "Oct 2025 – Sep 2026"
           },
-          "commits": 18,
-          "phases": 3,
+          "commits": 27,
+          "phases": 5,
           "repo": "arlf",
           "primaryLanguage": "Python",
           "domain": "AI infrastructure / LLM orchestration / Developer framework",
-          "description": "A lightweight Python framework that classifies incoming queries by complexity, routes them to the right LLM provider and model, optionally injects a RAG context hook, evaluates confidence, and retries via escalation — all without any LLM inside the framework itself. Supports OpenAI, Anthropic, Google Gemini, and local Ollama. Every routing decision is persisted to SQLite and surfaced in a Rich CLI dashboard.",
-          "story": "I built this because I was paying GPT-4o prices for 'what is Redis?' queries across three different apps. The classifier is pure Python heuristics — no LLM needed to decide which LLM to call. Cost savings show in real time on the Rich dashboard.",
+          "description": "A lightweight Python framework that classifies incoming queries by complexity, routes them to the right LLM provider and model, optionally injects a RAG context hook, evaluates confidence, and retries via escalation — with no LLM required inside the framework itself. Supports OpenAI, Anthropic, Google Gemini, and local Ollama. A semantic cache returns stored answers for near-identical queries at zero cost, every routing decision is emitted as an OpenTelemetry span, responses stream, and a routing eval harness scores tier accuracy and cost delta against a labelled set.",
+          "story": "I built this because I was paying GPT-4o prices for 'what is Redis?' queries across three different apps. The classifier is pure Python heuristics — no LLM needed to decide which LLM to call. Later I added an optional Ollama-backed classifier, because short-but-hard questions like 'why is this flaky?' kept scoring as simple on token count alone; it's opt-in and falls back to the heuristic when Ollama is down. The part I care about most is the last one: for nine months I'd been asserting the router picked well without ever measuring it. The eval harness fixed that, so the README shows an accuracy number instead of a claim.",
           "tags": [
             "Python 3.12",
             "OpenAI",
             "Anthropic",
             "Google Gemini",
             "Ollama",
+            "OpenTelemetry",
             "tiktoken",
             "structlog",
             "aiosqlite",
+            "numpy",
             "Rich",
             "click",
             "Pydantic v2",
@@ -818,33 +831,41 @@
           ],
           "highlights": [
             {
-              "label": "Policies",
-              "value": "cost_aware / quality_first / latency_first"
+              "label": "Evaluated",
+              "value": "Routing accuracy + cost delta on a labelled set"
             },
             {
               "label": "Classifier",
-              "value": "Pure Python heuristics — zero LLM calls"
+              "value": "Pure Python heuristics — zero LLM calls by default"
             },
             {
-              "label": "v0.1.0",
-              "value": "Live routing dashboard + decision explainer"
+              "label": "v0.2.0",
+              "value": "Semantic cache, OTel spans, streaming, eval harness"
             }
           ],
           "milestones": [
             {
               "year": 2025,
-              "label": "Core routing engine + adapters (Oct-Nov)"
+              "label": "Core routing engine + adapters (Oct–Nov)"
             },
             {
               "year": 2026,
-              "label": "Policies, confidence, Ollama, Gemini, RAG (Dec-Feb)"
+              "label": "Policies, confidence, Ollama, Gemini, RAG (Dec–Feb)"
             },
             {
               "year": 2026,
-              "label": "SQLite observability + Rich CLI, v0.1.0 (Mar-Apr)"
+              "label": "SQLite observability + Rich CLI, v0.1.0 (Mar–Apr)"
+            },
+            {
+              "year": 2026,
+              "label": "Optional Ollama-backed classifier with heuristic fallback (May)"
+            },
+            {
+              "year": 2026,
+              "label": "Semantic cache, OpenTelemetry, streaming, eval harness — v0.2.0 (Jun–Sep)"
             }
           ],
-          "version": "v0.1.0",
+          "version": "v0.2.0",
           "score": 72
         },
         {
@@ -926,17 +947,21 @@
           "name": "MCPHost",
           "binary": "mcphost",
           "dates": {
-            "display": "Feb 2025 – May 2026"
+            "display": "Feb 2025 – Aug 2026"
           },
-          "commits": 19,
+          "commits": 28,
           "primaryLanguage": "Rust",
-          "description": "A Rust MCP server that exposes local developer tools to Claude Desktop — file operations, shell execution, git history, and code search. Rust binary starts instantly, uses minimal memory, and gives full control over allowed paths and commands.",
-          "motivation": "Node.js MCP servers have large footprint. Rust binary starts instantly. Also wanted path and command allowlists.",
+          "description": "A Rust MCP server exposing local developer tools to Claude — file operations, shell execution, git history, and code search — over both stdio and Streamable HTTP. The protocol layer is hand-rolled rather than SDK-based, which made the 2026-07-28 revision a real migration: that release made MCP stateless, deleting the initialize handshake this server was originally built around.",
+          "motivation": "Node.js MCP servers have a large footprint; a Rust binary starts instantly. I also wanted path and command allowlists. Writing the protocol by hand instead of using the SDK meant I actually had to read each spec revision — which is how a stateless-protocol rewrite became a week of work rather than a surprise.",
           "tags": [
             "Rust",
             "Tokio",
+            "axum",
             "JSON-RPC 2.0",
+            "MCP 2026-07-28",
+            "Streamable HTTP",
             "MCP stdio",
+            "OAuth 2.1",
             "serde_json",
             "libgit2",
             "ignore crate",
@@ -945,12 +970,15 @@
           ],
           "features": [
             "9 tools: read_file, write_file, list_directory, run_command, search_files, ask_ollama, git_log, git_diff, git_status",
-            "allowed_paths config — file tools restricted",
-            "allowed_commands config — shell allowlist",
-            "ask_ollama — delegate sub-queries to local model",
-            "File change notifications via MCP subscriptions"
+            "Two transports: stdio and Streamable HTTP behind one Transport trait",
+            "Stateless dispatch — no initialize handshake; protocol version and client info read per request from _meta",
+            "server/discover, resultType on every result, cacheable ttl on list/read",
+            "subscriptions/listen for file change notifications",
+            "OAuth 2.1 resource server on HTTP — RFC 9728 metadata, audience validation",
+            "allowed_paths and allowed_commands — the security boundary on both transports",
+            "ask_ollama — delegate sub-queries to a local model"
           ],
-          "version": "v1.0.0",
+          "version": "v2.0.0",
           "score": 74
         },
         {
